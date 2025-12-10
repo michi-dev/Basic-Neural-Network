@@ -7,13 +7,14 @@ X = df[['HighBP', 'HighChol', 'Smoker', 'PhysActivity', 'Veggies', 'Fruits', 'Ag
 ## Input Features (X)
 
 The model uses the following health and lifestyle variables as inputs:
-	•	HighBP – indicator of high blood pressure
-	•	HighChol – indicator of high cholesterol
-	•	Smoker – smoking status
-	•	PhysActivity – physical activity level
-	•	Veggies – vegetable consumption
-	•	Fruits – fruit consumption
-	•	Age – age category of the individual
+
+- **HighBP** – indicator of high blood pressure  
+- **HighChol** – indicator of high cholesterol  
+- **Smoker** – smoking status  
+- **PhysActivity** – physical activity level  
+- **Veggies** – vegetable consumption  
+- **Fruits** – fruit consumption  
+- **Age** – age category of the individual  
 
 ## Output Features (Y)
 
